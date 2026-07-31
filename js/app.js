@@ -117,7 +117,7 @@ function initContactForm() {
     // Build mailto
     const subject = encodeURIComponent(`Portfolio Contact from ${name.value}`);
     const body = encodeURIComponent(`Name: ${name.value}\nEmail: ${email.value}\n\n${message.value}`);
-    window.open(`mailto:hello@example.com?subject=${subject}&body=${body}`);
+    window.open(`mailto:chhoysokunthanou@gmail.com?subject=${subject}&body=${body}`);
 
     // Show success state
     form.style.display = 'none';
