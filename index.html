@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAFAF8">
+
+  <!-- SEO -->
+  <title>Chhoy Sokunthanou Portfolio</title>
+  <meta name="description"
+    content="Software Engineer and FinTech student building elegant, high-performance applications. Explore my projects, experience, and technical expertise.">
+  <meta name="author" content="Chhoy Sokunthanou">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chhoy Sokunthanou — Software Engineer">
+  <meta property="og:description"
+    content="Software Engineer and FinTech student building elegant, high-performance applications.">
+  <meta property="og:url" content="https://chhoysokunthanou.dev">
+  <meta property="og:site_name" content="Chhoy Sokunthanou">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chhoy Sokunthanou — Software Engineer">
+  <meta name="twitter:description"
+    content="Software Engineer and FinTech student building elegant, high-performance applications.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chhoy Sokunthanou",
+    "jobTitle": "Software Engineer",
+    "url": "https://chhoysokunthanou.dev",
+    "sameAs": [
+      "https://github.com/chhoysokunthanou",
+      "https://linkedin.com/in/chhoysokunthanou"
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111827'/><text x='50%' y='68%' font-size='50' font-weight='bold' fill='%23FFFFFF' text-anchor='middle'>CS</text></svg>">
+</head>
+
+<body>
+  <noscript>This site requires JavaScript for the best experience. Please enable it to continue.</noscript>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Home">CS.</a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#tech-stack" class="nav-link">Stack</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-k-hint" aria-label="Open command palette">
+          <kbd>⌘K</kbd>
+        </button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode"></button>
+        <button class="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-panel">
+      <button class="mobile-menu-close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <nav class="mobile-menu-links" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-menu-link">About</a>
+        <a href="#tech-stack" class="mobile-menu-link">Tech Stack</a>
+        <a href="#projects" class="mobile-menu-link">Projects</a>
+        <a href="#experience" class="mobile-menu-link">Experience</a>
+        <a href="#leadership" class="mobile-menu-link">Leadership</a>
+        <a href="#education" class="mobile-menu-link">Education</a>
+        <a href="#contact" class="mobile-menu-link">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section id="hero" class="hero">
+    <div class="hero-aurora" aria-hidden="true">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+      <div class="hero-blob hero-blob-3"></div>
+    </div>
+    <canvas id="particles-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content container">
+      <div class="hero-badge hero-enter hero-enter-1">
+        <span class="hero-badge-dot"></span>
+        Open to opportunities
+      </div>
+
+      <h1 class="hero-title hero-enter hero-enter-2">Chhoy Sokunthanou</h1>
+
+      <div class="hero-subtitle hero-enter hero-enter-3">
+        <span id="typing-text"></span><span class="typing-cursor" aria-hidden="true"></span>
+      </div>
+
+      <p class="hero-description hero-enter hero-enter-4">
+        BSc Software Development student passionate about AI, cloud computing, and software systems.<br>
+        Building impactful technology projects and continuously mastering new skills.
+      </p>
+
+      <div class="hero-ctas hero-enter hero-enter-5">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       ABOUT
+       ============================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">About</span>
+        <h2 class="section-title">Building things that matter.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a motivated BSc Software Development student at the American University of Phnom Penh (AUPP) with a
+            strong interest in software systems, AI, and cloud computing. My journey started with a curiosity about how
+            software shapes the world and it quickly evolved into a passion for building impactful technology
+            projects.
+          </p>
+          <p>
+            Whether I'm building AI-based tools like Economist-Bot, full-stack web applications with React and Supabase,
+            or writing machine learning pipelines for native language transliteration, I approach every challenge with a
+            commitment to continuous learning and technical excellence.
+          </p>
+          <p>
+            Beyond engineering, I actively lead student organizations as the President of the AUPP Trading Club, drive
+            marketing strategies for Startup Grind, and engage in cross-cultural leadership initiatives.
+          </p>
+        </div>
+
+        <div class="about-image-wrapper reveal-right">
+          <div class="about-carousel">
+            <div class="carousel-track">
+              <!-- Slide 1 -->
+              <div class="carousel-slide">
+                <img src="assets/images/experiences/profile1.jpg" alt="Chhoy Sokunthanou" />
+              </div>
+              <!-- Slide 2 -->
+              <div class="carousel-slide">
+                <img src="assets/images/experiences/profile2.jpg" alt="Chhoy Sokunthanou" />
+              </div>
+              <!-- Slide 3 -->
+              <div class="carousel-slide">
+                <img src="assets/images/experiences/profile3.jpg" alt="Chhoy Sokunthanou" />
+              </div>
+              <!-- Slide 4 -->
+              <div class="carousel-slide">
+                <img src="assets/images/experiences/profile4.jpg" alt="Chhoy Sokunthanou" />
+              </div>
+              <!-- Slide 5 -->
+              <div class="carousel-slide">
+                <img src="assets/images/experiences/profile5.jpg" alt="Chhoy Sokunthanou" />
+              </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <button class="carousel-nav-btn carousel-prev" aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-nav-btn carousel-next" aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-item">
+          <span class="stat-number" data-count="9" data-suffix="+">0</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="10" data-suffix="+">0</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="2" data-suffix="+">0</span>
+          <span class="stat-label">Years Coding</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="3" data-suffix=".9">0</span>
+          <span class="stat-label">GPA / 4.0</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       TECH STACK
+       ============================================ -->
+  <section id="tech-stack" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Tech Stack</span>
+        <h2 class="section-title">Technologies I work with.</h2>
+        <p class="section-description">Tools and languages I use to turn ideas into products.</p>
+      </div>
+
+      <div class="tech-categories reveal" role="tablist">
+        <button class="tech-category-btn active" data-category="all" role="tab" aria-selected="true">All</button>
+        <button class="tech-category-btn" data-category="languages" role="tab">Languages</button>
+        <button class="tech-category-btn" data-category="frontend" role="tab">Frontend</button>
+        <button class="tech-category-btn" data-category="cloud" role="tab">Data & Cloud</button>
+        <button class="tech-category-btn" data-category="tools" role="tab">Tools</button>
+      </div>
+
+      <div class="tech-grid" id="tech-grid">
+        <!-- Languages -->
+        <div class="tech-card reveal stagger-1" data-category="languages">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#3776AB">
+              <path
+                d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" />
+            </svg>
+          </div>
+          <span class="tech-name">Python</span>
+        </div>
+
+        <div class="tech-card reveal stagger-2" data-category="languages">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#007396">
+              <path
+                d="M15.42 16.59c-2.31 0-4.73.53-6.17 1.54-.7.49-1.05 1.15-.99 1.83.07.82.72 1.48 1.82 1.84 1.48.51 3.55.77 5.76.77 2.19 0 4.25-.26 5.72-.74 1.1-.36 1.76-1.02 1.84-1.84.05-.68-.3-1.34-1-1.83-1.44-1.01-3.85-1.54-6.16-1.54zm-6.84-1.55c-1.31.5-2.07 1.16-2.14 1.95-.08.92.68 1.69 1.95 2.11 1.75.59 4.3.9 7.03.9 2.75 0 5.3-.32 7.05-.91 1.25-.42 2.01-1.19 1.93-2.11-.07-.79-.83-1.45-2.14-1.95-1.56-.6-3.88-.93-6.84-.93-2.94 0-5.26.33-6.84.94zm9.32-2.52c.21 0 .42 0 .62.01.62-.27.9-.76.8-1.35-.11-1.36-1.88-2.38-4.22-2.38-1.56 0-2.88.38-3.66.98-.38.29-.63.63-.7 1.01-.13 1.35 1.63 2.37 3.96 2.37 1.13 0 2.22-.16 3.06-.44.05-.07.1-.13.14-.2zm-3.2-.64c-1.8 0-3.23-.74-3.15-1.74.08-1.01 1.63-1.73 3.44-1.73 1.81 0 3.23.74 3.15 1.73-.08.99-1.63 1.74-3.44 1.74zM16 11.23c-2.34 0-4.12-.76-4.04-1.78.08-1.02 1.93-1.79 4.28-1.79 2.35 0 4.14.77 4.05 1.79-.08 1.02-1.94 1.78-4.29 1.78zm-.01-4.22c-2.02 0-3.61-.71-3.53-1.66.07-.94 1.74-1.65 3.76-1.65 2.03 0 3.63.7 3.55 1.65-.07.95-1.75 1.66-3.78 1.66z" />
+            </svg>
+          </div>
+          <span class="tech-name">Java</span>
+        </div>
+
+        <div class="tech-card reveal stagger-3" data-category="languages">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#F7DF1E">
+              <path
+                d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+            </svg>
+          </div>
+          <span class="tech-name">JavaScript</span>
+        </div>
+
+        <div class="tech-card reveal stagger-3" data-category="languages">
+          <div class="tech-icon" style="color: #E34F26;">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.071-.757.541-6.016.077-.86H5.879l.209 2.4h7.633l-.207 2.328H6.299l.63 7.012h7.206l-.294 3.198-1.841.5-1.841-.5-.119-1.328h-2.4l.228 2.627L12 19.592l3.74-1.028.507-5.698H8.531z" />
+            </svg>
+          </div>
+          <span class="tech-name">HTML / CSS</span>
+        </div>
+
+        <!-- Frontend -->
+        <div class="tech-card reveal stagger-4" data-category="frontend">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#61DAFB">
+              <path
+                d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.31 0-.592.06-.84.18C4.897 2.163 4.406 4.068 4.743 6.56c-2.39.666-3.973 1.738-3.973 2.856 0 1.118 1.586 2.195 3.98 2.862-.34 2.487.155 4.388 1.52 5.038.247.117.53.174.84.174 1.347 0 3.106-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.31 0 .592-.057.84-.176 1.366-.65 1.86-2.55 1.52-5.038 2.397-.668 3.983-1.745 3.983-2.863 0-1.116-1.584-2.192-3.976-2.856.338-2.49-.154-4.39-1.52-5.04a1.907 1.907 0 0 0-.84-.178zM16.6 2.873c.57.27.834 1.29.606 2.735a13.284 13.284 0 0 0-.145 1.16c-.8-.174-1.69-.302-2.642-.38a18.51 18.51 0 0 0-1.612-1.97c1.532-1.42 2.967-2.2 3.793-2.2zm-4.602 3.468c.376.41.744.846 1.1 1.3-.354-.016-.714-.024-1.078-.024-.367 0-.73.008-1.085.024a16.213 16.213 0 0 1 1.063-1.3zM7.4 2.873c.076-.037.163-.055.257-.055.826 0 2.26.78 3.79 2.196a18.376 18.376 0 0 0-1.607 1.963c-.953.078-1.843.207-2.645.38-.07-.423-.12-.84-.147-1.243-.178-1.39.068-2.392.352-2.578zM3.92 9.42c.047-.014.093-.028.14-.04a25.5 25.5 0 0 1 1.526-.357c.19.534.41 1.086.66 1.647a20.88 20.88 0 0 1-.653 1.63 17.04 17.04 0 0 1-1.61-.347c-.424-.14-.784-.29-1.05-.44-.347-.192-.465-.37-.465-.478s.118-.287.465-.48c.267-.15.626-.3 1.05-.44zm.98 4.04c.8.174 1.693.303 2.648.38a18.505 18.505 0 0 0 1.614 1.972c-1.533 1.42-2.967 2.2-3.793 2.2a.703.703 0 0 1-.257-.056c-.577-.27-.835-1.293-.607-2.737.048-.283.11-.577.183-.883zm5.1 4.14a16.213 16.213 0 0 1-1.063-1.3c.354.017.714.025 1.078.025.367 0 .73-.008 1.085-.025-.362.457-.73.893-1.1 1.3zm5.198-1.97c.093.306.156.6.205.884.177 1.39-.067 2.392-.35 2.578-.577.27-1.72-.344-3.24-1.44l-.072-.06a18.506 18.506 0 0 0 1.607-1.967c.953-.078 1.843-.207 2.645-.38zm1.463-1.585a20.88 20.88 0 0 1-.653-1.63c.248-.56.467-1.113.657-1.646.575.13 1.098.277 1.563.42.423.14.783.29 1.05.44.346.192.464.37.464.48 0 .106-.118.286-.465.478-.267.15-.626.3-1.05.44a17.29 17.29 0 0 1-1.566.418zm-1.156-3.37c-.345-.597-.714-1.17-1.106-1.71.37-.016.745-.025 1.124-.025.38 0 .755.008 1.123.024-.392.54-.76 1.114-1.1 1.71h-.04zm-3.3-.004c-.58.84-1.107 1.733-1.576 2.67a20.09 20.09 0 0 1-1.686-.404c.27-.63.538-1.253.856-1.857.26-.49.537-.97.83-1.436.188.01.378.014.57.014.192 0 .383-.005.575-.014.292.465.57.946.83 1.436.318.603.588 1.226.857 1.856a20.105 20.105 0 0 1-1.687.404c-.47-.937-.997-1.83-1.576-2.67h.007zm1.65 4.734c-.348-.6-.695-1.22-1.016-1.862.335.018.674.028 1.016.028.342 0 .68-.01 1.016-.028-.322.642-.668 1.262-1.016 1.862z" />
+              <circle cx="12" cy="12" r="1.484" />
+            </svg>
+          </div>
+          <span class="tech-name">React</span>
+        </div>
+
+        <!-- Data & Cloud -->
+        <div class="tech-card reveal stagger-5" data-category="cloud">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#3ECF8E">
+              <path
+                d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1.745 14.578l-4.708.001c-.482 0-.82-.49-.613-.918l3.072-6.304c.22-.451.874-.451 1.094 0l3.073 6.304c.207.428-.131.918-.614.918h-1.304z" />
+            </svg>
+          </div>
+          <span class="tech-name">Supabase</span>
+        </div>
+
+        <div class="tech-card reveal stagger-6" data-category="cloud">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#4169E1">
+              <path
+                d="M23.555 8.729a1.505 1.505 0 00-.406-.782 1.534 1.534 0 00-.774-.403c-.563-.115-1.664-.32-2.774-.48-.13-.02-.26-.03-.39-.05l-.26.048c1.087.177 2.132.366 2.659.476a.49.49 0 01.249.132.482.482 0 01.13.254c.023.122-.024.378-.372.95-.348.572-1.02 1.378-2.068 2.222-2.187 1.757-5.754 3.82-10.207 4.832-4.453 1.012-8.255 1.006-10.58.635-1.117-.178-1.89-.42-2.332-.639a1.81 1.81 0 01-.477-.325.555.555 0 01-.086-.112.478.478 0 01.034-.45l.255-.462c-.326.614-.534 1.037-.486 1.29a.489.489 0 00.132.252.49.49 0 00.25.133c.527.106 1.645.313 2.755.46.129.016.258.03.387.043l.256-.04c-1.085-.165-2.127-.345-2.655-.45a.482.482 0 01-.25-.129.48.48 0 01-.129-.252c-.02-.12.024-.373.372-.948.347-.574 1.018-1.382 2.066-2.228 2.187-1.762 5.755-3.827 10.207-4.84 4.454-1.014 8.256-1.012 10.58-.643 1.118.177 1.891.418 2.333.636.216.107.38.226.482.357a.488.488 0 01.108.257z" />
+              <ellipse cx="11.6" cy="12.3" rx="10.7" ry="4.5" fill="none" stroke="#4169E1" stroke-width=".8" />
+            </svg>
+          </div>
+          <span class="tech-name">PostgreSQL</span>
+        </div>
+
+        <div class="tech-card reveal stagger-7" data-category="cloud">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#FF9900">
+              <path
+                d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 01-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 01-.287-.374 6.18 6.18 0 01-.248-.467c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.296.072-.583.16-.863.272a2.287 2.287 0 01-.28.104.488.488 0 01-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 01.224-.167c.28-.144.616-.264 1.01-.36a4.779 4.779 0 011.18-.143c.899 0 1.556.204 1.979.615.416.41.624 1.034.624 1.87v2.464h.04zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 00-.735-.136 6.02 6.02 0 00-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 01-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 01.32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 01.311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 01-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 01-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.271-.15.327-.064.048-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 01-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.32.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 00.415-.758.777.777 0 00-.215-.559c-.144-.151-.415-.287-.806-.399l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 01-.4-1.158c0-.335.073-.63.216-.886.144-.255.336-.479.575-.654.24-.184.51-.32.83-.415a3.56 3.56 0 011.006-.136c.176 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 01.24.2.43.43 0 01.071.263v.375c0 .168-.064.256-.184.256a.83.83 0 01-.303-.096 3.652 3.652 0 00-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.694 0 .223.08.415.24.567.16.152.454.304.87.44l1.133.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.742.167-1.142.167z" />
+              <path
+                d="M21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.224-.024-.527.272-.352 3.384 1.963 7.559 3.153 11.878 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.288.382.608z" />
+              <path
+                d="M22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z" />
+            </svg>
+          </div>
+          <span class="tech-name">AWS</span>
+        </div>
+
+        <div class="tech-card reveal stagger-8" data-category="cloud">
+          <div class="tech-icon" style="color: var(--text-main);">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 22.525H0l12-21.05 12 21.05z" />
+            </svg>
+          </div>
+          <span class="tech-name">Vercel</span>
+        </div>
+
+        <div class="tech-card reveal stagger-9" data-category="cloud">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#46E3B7">
+              <path d="M11.95 24A12 12 0 010 12h5.73a6.27 6.27 0 106.22-6.27V0A12 12 0 0111.95 24z" />
+            </svg>
+          </div>
+          <span class="tech-name">Render</span>
+        </div>
+
+        <!-- Tools -->
+        <div class="tech-card reveal stagger-10" data-category="tools">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="#F05032">
+              <path
+                d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.66 2.66c.645-.222 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.72.719-1.886.719-2.605 0-.538-.536-.67-1.32-.4-1.978l-2.48-2.48v6.53c.175.087.34.202.487.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.218-.09-.423-.226-.605-.406-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" />
+            </svg>
+          </div>
+          <span class="tech-name">Git</span>
+        </div>
+
+        <div class="tech-card reveal stagger-11" data-category="tools">
+          <div class="tech-icon" style="color: var(--text-main);">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+            </svg>
+          </div>
+          <span class="tech-name">GitHub</span>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       PROJECTS
+       ============================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Top Projects.</h2>
+        <p class="section-description">Each project represents a real problem I cared about solving.</p>
+      </div>
+
+      <div class="projects-toolbar reveal">
+        <div class="projects-filters"></div>
+        <div class="projects-search">
+          <svg class="projects-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" class="projects-search-input" placeholder="Search projects..."
+            aria-label="Search projects">
+        </div>
+      </div>
+
+      <div class="projects-grid"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       EXPERIENCE
+       ============================================ -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Where I've been.</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">Present</span>
+          <h3 class="timeline-title">AUPP Trading Club</h3>
+          <p class="timeline-company">Club President — Phnom Penh, Cambodia</p>
+          <div class="timeline-description">
+            <ul>
+              <li>Lead and engage like-minded university students on financial markets, algorithmic trading concepts,
+                and macro fundamental news</li>
+              <li>Organize knowledge-sharing sessions on market analysis and quantitative trading strategies</li>
+            </ul>
+          </div>
+          <div class="timeline-tags">
+            <span class="tag">Leadership</span>
+            <span class="tag">Trading</span>
+            <span class="tag">Macroeconomics</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2025 — 2026</span>
+          <h3 class="timeline-title">Startup Grind Cambodia</h3>
+          <p class="timeline-company">Marketing Team Lead — Hybrid</p>
+          <div class="timeline-description">
+            <ul>
+              <li>Lead marketing strategy for entrepreneurship events</li>
+              <li>Connected local startups with international innovation networks</li>
+              <li>Managed audience engagement campaigns</li>
+            </ul>
+          </div>
+          <div class="timeline-tags">
+            <span class="tag">Marketing</span>
+            <span class="tag">Event Operations</span>
+            <span class="tag">Networking</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2024 — 2025</span>
+          <h3 class="timeline-title">American University of Phnom Penh</h3>
+          <p class="timeline-company">Events Volunteer — On-site & Off-site</p>
+          <div class="timeline-description">
+            <ul>
+              <li>Actively supported major university events, logistics, and student engagement operations</li>
+              <li>Assisted campus event coordinators during international guest visits and academic conferences</li>
+            </ul>
+          </div>
+          <div class="timeline-tags">
+            <span class="tag">Event Operations</span>
+            <span class="tag">Logistics</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2024</span>
+          <h3 class="timeline-title">TEDxPhnomPenh</h3>
+          <p class="timeline-company">Volunteer, Registration Manager</p>
+          <div class="timeline-description">
+            <ul>
+              <li>Assisted with audience management, ticket checking, and on-site registration operations</li>
+              <li>Ensured seamless check-in experience for hundreds of conference attendees</li>
+            </ul>
+          </div>
+          <div class="timeline-tags">
+            <span class="tag">Registration</span>
+            <span class="tag">Audience Management</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2023</span>
+          <h3 class="timeline-title">32nd SEAGAME</h3>
+          <p class="timeline-company">EMCEE, OCIC Venue</p>
+          <div class="timeline-description">
+            <ul>
+              <li>Hosted and represented Cambodia during the 32nd SEA Games</li>
+              <li>Engaged international audiences with public speaking and event representation</li>
+            </ul>
+          </div>
+          <div class="timeline-tags">
+            <span class="tag">Public Speaking</span>
+            <span class="tag">Event Representation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       LEADERSHIP
+       ============================================ -->
+  <section id="leadership" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Leadership</span>
+        <h2 class="section-title">Beyond the code.</h2>
+        <p class="section-description">Leading teams, building communities, and creating impact.</p>
+      </div>
+
+      <div class="leadership-grid">
+        <!-- Card 1 -->
+        <div class="leadership-card reveal stagger-1">
+          <div class="leadership-card-media">
+            <img src="assets/images/experiences/startupgrind.png" alt="Startup Grind Phnom Penh" />
+          </div>
+          <div class="leadership-card-content">
+            <h3 class="leadership-card-title">Marketing Team Lead</h3>
+            <div class="leadership-card-org">Startup Grind Phnom Penh</div>
+            <div class="leadership-card-date">Jun 2025 — Feb 2026, Cambodia</div>
+            <p class="leadership-card-desc">Led marketing strategy for entrepreneurship events, connected local startups
+              with international innovation networks, and managed audience engagement campaigns.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="leadership-card reveal stagger-2">
+          <div class="leadership-card-media">
+            <img src="assets/images/experiences/aiesec.png" alt="AIESEC" />
+          </div>
+          <div class="leadership-card-content">
+            <h3 class="leadership-card-title">Business Development Member</h3>
+            <div class="leadership-card-org">AIESEC</div>
+            <div class="leadership-card-date">May 2025 — Present, Cambodia</div>
+            <p class="leadership-card-desc">Contributed to partnership development, youth exchange initiatives, and
+              cross-cultural stakeholder communication.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="leadership-card reveal stagger-3">
+          <div class="leadership-card-media">
+            <img src="assets/images/experiences/aciyls.jpg" alt="ASEAN-China-India Summit" />
+          </div>
+          <div class="leadership-card-content">
+            <h3 class="leadership-card-title">Regional Finalist</h3>
+            <div class="leadership-card-org">ASEAN-China-India Youth Leadership Summit</div>
+            <div class="leadership-card-date">2024, Phnom Penh, Cambodia</div>
+            <p class="leadership-card-desc">Selected as a regional finalist in the Youth Leadership Summit,
+              collaborating on cross-border innovation and youth policy solutions.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="leadership-card reveal stagger-4">
+          <div class="leadership-card-media">
+            <img src="assets/images/experiences/NOCC.png" alt="32nd SEAGAME 2023" />
+          </div>
+          <div class="leadership-card-content">
+            <h3 class="leadership-card-title">Event Emcee</h3>
+            <div class="leadership-card-org">32nd SEAGAME (2023) — International Sports Event</div>
+            <div class="leadership-card-date">April 2023 — May 2023, Cambodia</div>
+            <p class="leadership-card-desc">Hosted and represented Cambodia during the 32nd SEA Games, engaging
+              international audiences with public speaking and event representation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       EDUCATION
+       ============================================ -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Education</span>
+        <h2 class="section-title">Academic foundation.</h2>
+      </div>
+
+      <div class="education-card reveal">
+        <div class="education-card-media">
+          <img src="assets/images/experiences/aupp.png" alt="AUPP" />
+        </div>
+        <div class="education-card-content">
+          <h3 class="education-degree">Bachelor of Science in Software Development</h3>
+          <p class="education-school">American University of Phnom Penh (AUPP) — 2023 – Present</p>
+          <p class="education-date">GPA: 3.9 / 4.0 — 100% Scholarship Recipient</p>
+          <p class="education-details">
+            Focusing on software architecture, machine learning, cloud concepts, and data structures. Combining academic
+            rigor with hands-on application development and student leadership.
+          </p>
+          <div class="education-coursework">
+            <span class="tag">Software Systems</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Cloud Computing</span>
+            <span class="tag">Data Structures & Algorithms</span>
+            <span class="tag">API Integration</span>
+            <span class="tag">SQL & Databases</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CERTIFICATIONS
+       ============================================ -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Certifications</span>
+        <h2 class="section-title">Continuous learning.</h2>
+      </div>
+
+      <div class="certifications-grid">
+        <div class="cert-card reveal stagger-1">
+          <h3 class="cert-card-title">100% Scholarship Recipient (AMT)</h3>
+          <p class="cert-card-issuer">American University of Phnom Penh (AUPP)</p>
+          <p class="cert-card-date">Full Academic Merit Scholarship</p>
+        </div>
+
+        <div class="cert-card reveal stagger-2">
+          <h3 class="cert-card-title">100% Full STEM Genius Scholarship</h3>
+          <p class="cert-card-issuer">CamTech University of Science & Technology</p>
+          <p class="cert-card-date">National STEM Recognition</p>
+        </div>
+
+        <div class="cert-card reveal stagger-3">
+          <h3 class="cert-card-title">Cloud Computing Foundations</h3>
+          <p class="cert-card-issuer">AWS Academy (Remote)</p>
+          <p class="cert-card-date">Issued 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SKILLS
+       ============================================ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">What I bring to the table.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal stagger-1">
+          <h3 class="skill-group-title">Languages & Frameworks</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript (ES6+)</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">SQL (Basic)</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal stagger-2">
+          <h3 class="skill-group-title">Technical Domains</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Cloud Concepts</span>
+            <span class="skill-tag">Cybersecurity Fundamentals</span>
+            <span class="skill-tag">MicroPython</span>
+            <span class="skill-tag">API Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal stagger-3">
+          <h3 class="skill-group-title">Tools & Hardware</h3>
+          <div class="skill-list">
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Supabase</span>
+            <span class="skill-tag">ESP / Microcontrollers</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+
+        <div class="skill-group skill-group-wide reveal stagger-4">
+          <h3 class="skill-group-title">Soft Skills & Leadership</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Public Speaking</span>
+            <span class="skill-tag">Cross-Cultural Communication</span>
+            <span class="skill-tag">Leadership & Team Collaboration</span>
+            <span class="skill-tag">Event Operations</span>
+            <span class="skill-tag">Strategic Thinking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CONTACT
+       ============================================ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's build something together.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Get in touch</h3>
+          <p>
+            Whether you have a project in mind, an internship opportunity, or just want to chat about technology — I'd
+            love to hear from you. I typically respond within 24 hours.
+          </p>
+
+          <div class="contact-channels">
+            <a href="mailto:chhoysokunthanou@gmail.com" class="contact-channel">
+              <div class="contact-channel-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-channel-label">Email</span>
+                <span class="contact-channel-value">chhoysokunthanou@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/nXuuuu" target="_blank" rel="noopener" class="contact-channel">
+              <div class="contact-channel-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-channel-label">GitHub</span>
+                <span class="contact-channel-value">https://github.com/nXuuuu</span>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sokunthanou-chhoy/" target="_blank" rel="noopener"
+              class="contact-channel">
+              <div class="contact-channel-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-channel-label">LinkedIn</span>
+                <span class="contact-channel-value">https://www.linkedin.com/in/sokunthanou-chhoy</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name" required>
+              <span class="form-error">Please enter your name</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com"
+                required>
+              <span class="form-error">Please enter a valid email</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" class="form-textarea"
+                placeholder="Tell me about your project or opportunity..." rows="5" required></textarea>
+              <span class="form-error">Please enter a message</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+          </form>
+
+          <div class="contact-success">
+            <div class="contact-success-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h3>Message sent!</h3>
+            <p>Your email client should open shortly. I'll get back to you as soon as possible.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-text">© 2026 Chhoy Sokunthanou.</p>
+        <div class="footer-links">
+          <a href="https://github.com/nXuuuu" target="_blank" rel="noopener" class="footer-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sokunthanou-chhoy" target="_blank" rel="noopener" class="footer-link"
+            aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+          <a href="mailto:chhoysokunthanou@gmail.com" class="footer-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================
+       BACK TO TOP
+       ============================================ -->
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+
+  <!-- ============================================
+       PROJECT MODAL
+       ============================================ -->
+  <div class="project-modal-overlay" aria-modal="true" role="dialog">
+    <div class="project-modal">
+      <div class="project-modal-header">
+        <h2 class="project-modal-title" style="font-size:var(--text-h3);font-weight:var(--weight-semibold)">Project</h2>
+        <button class="project-modal-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="project-modal-body"></div>
+    </div>
+  </div>
+
+
+  <!-- ============================================
+       COMMAND PALETTE
+       ============================================ -->
+  <div class="command-palette-overlay" aria-modal="true" role="dialog" aria-label="Command palette">
+    <div class="command-palette">
+      <div class="command-palette-input-wrapper">
+        <svg class="command-palette-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" class="command-palette-input" placeholder="Type a command or search..."
+          aria-label="Search commands">
+      </div>
+      <div class="command-palette-results" role="listbox"></div>
+      <div class="command-palette-footer">
+        <div class="command-palette-footer-hints">
+          <span class="command-palette-footer-hint">
+            <kbd>↑↓</kbd> navigate
+          </span>
+          <span class="command-palette-footer-hint">
+            <kbd>↵</kbd> select
+          </span>
+          <span class="command-palette-footer-hint">
+            <kbd>esc</kbd> close
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

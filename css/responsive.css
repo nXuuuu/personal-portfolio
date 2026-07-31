@@ -1,0 +1,195 @@
+/* ============================================
+   RESPONSIVE BREAKPOINTS
+   Mobile-first overrides. Every adjustment
+   draws from the same token layer.
+   ============================================ */
+
+
+/* ---- Tablet and below (≤ 1024px) ---- */
+@media (max-width: 1024px) {
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+
+  .about-image-wrapper {
+    max-width: 400px;
+    margin-inline: auto;
+    aspect-ratio: 1;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+
+  .hero-content {
+    padding-block: var(--space-12);
+  }
+}
+
+
+/* ---- Large phones and below (≤ 768px) ---- */
+@media (max-width: 768px) {
+
+  :root {
+    --section-spacing: clamp(3rem, 6vw, 5rem);
+  }
+
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  /* Navigation — switch to mobile */
+  .nav-links { display: none; }
+  .cmd-k-hint { display: none; }
+  .mobile-menu-toggle { display: flex; }
+
+  /* Hero */
+  .hero {
+    min-height: calc(100vh - 40px);
+    min-height: calc(100svh - 40px);
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    margin-inline: auto;
+  }
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  /* About */
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  /* Tech */
+  .tech-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: var(--space-3);
+  }
+
+  /* Projects */
+  .projects-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .projects-search {
+    width: 100%;
+  }
+
+  /* Services */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Certifications */
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Modal */
+  .project-modal-overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+  .project-modal {
+    max-width: 100%;
+    max-height: 90vh;
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+  }
+
+  /* Command palette */
+  .command-palette-overlay {
+    padding: var(--space-4);
+    padding-top: 10vh;
+  }
+
+  /* Back to top */
+  .back-to-top {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+}
+
+
+/* ---- Small phones (≤ 480px) ---- */
+@media (max-width: 480px) {
+
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-8);
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-2);
+  }
+
+  .tech-card {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .leadership-grid {
+    gap: var(--space-4);
+  }
+
+  .contact-form {
+    padding: var(--space-5);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+/* ---- Large screens (≥ 1440px) ---- */
+@media (min-width: 1440px) {
+
+  .container {
+    padding-inline: var(--space-8);
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}

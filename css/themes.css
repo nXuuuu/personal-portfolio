@@ -1,0 +1,198 @@
+/* ============================================
+   DESIGN TOKENS
+   The complete visual language.
+   Every value used across the site originates here.
+   ============================================ */
+
+:root {
+  /* ---- Color Palette — Light Mode ---- */
+  --color-bg:                #FAFAF8;
+  --color-surface:           #FFFFFF;
+  --color-surface-secondary: #F4F4F5;
+  --color-surface-hover:     #EBEBEC;
+  --color-text-primary:      #111111;
+  --color-text-secondary:    #6B7280;
+  --color-text-tertiary:     #9CA3AF;
+  --color-accent:            #4F8CFF;
+  --color-accent-hover:      #3B7BF0;
+  --color-accent-subtle:     rgba(79, 140, 255, 0.08);
+  --color-accent-purple:     #8B5CF6;
+  --color-accent-cyan:       #22D3EE;
+  --color-success:           #22C55E;
+  --color-warning:           #F59E0B;
+  --color-danger:            #EF4444;
+  --color-border:            rgba(0, 0, 0, 0.06);
+  --color-border-strong:     rgba(0, 0, 0, 0.12);
+  --color-selection-bg:      rgba(79, 140, 255, 0.15);
+  --color-code-bg:           #F4F4F5;
+  --color-nav-bg:            rgba(250, 250, 248, 0.8);
+  --color-overlay:           rgba(0, 0, 0, 0.4);
+  --color-skeleton:          #E5E7EB;
+
+  /* ---- Color Palette — Dark Mode (overridden below) ---- */
+
+  /* ---- Typography ---- */
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono:  'JetBrains Mono', 'SF Mono', 'Fira Code', 'Consolas', monospace;
+
+  /* Fluid type scale */
+  --text-display: clamp(2.75rem, 5.5vw, 4.5rem);
+  --text-h1:      clamp(2rem, 4vw, 3rem);
+  --text-h2:      clamp(1.5rem, 3vw, 2rem);
+  --text-h3:      1.25rem;
+  --text-body:    1.0625rem;
+  --text-small:   0.875rem;
+  --text-xs:      0.75rem;
+
+  /* Weights */
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* Leading */
+  --leading-none:    1;
+  --leading-tight:   1.15;
+  --leading-snug:    1.35;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.8;
+
+  /* Tracking */
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.04em;
+  --tracking-wider:   0.08em;
+  --tracking-widest:  0.14em;
+
+  /* ---- Spacing (4px base) ---- */
+  --space-0:  0;
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ---- Border Radius ---- */
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   14px;
+  --radius-xl:   20px;
+  --radius-2xl:  28px;
+  --radius-full: 9999px;
+
+  /* ---- Shadows — Light Mode ---- */
+  --shadow-xs:    0 1px 2px rgba(0,0,0,0.03);
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+  --shadow-md:    0 4px 6px -1px rgba(0,0,0,0.06), 0 2px 4px -2px rgba(0,0,0,0.04);
+  --shadow-lg:    0 10px 25px -3px rgba(0,0,0,0.08), 0 4px 6px -4px rgba(0,0,0,0.04);
+  --shadow-xl:    0 20px 50px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.04);
+  --shadow-2xl:   0 25px 60px -12px rgba(0,0,0,0.15);
+  --shadow-inner: inset 0 2px 4px rgba(0,0,0,0.03);
+  --shadow-ring:  0 0 0 3px var(--color-accent-subtle);
+
+  /* ---- Motion ---- */
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-bounce:   cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --ease-smooth:   cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  --duration-instant:  100ms;
+  --duration-fast:     150ms;
+  --duration-normal:   250ms;
+  --duration-moderate: 350ms;
+  --duration-slow:     500ms;
+  --duration-slower:   700ms;
+  --duration-slowest:  1000ms;
+
+  /* ---- Z-Index ---- */
+  --z-behind:   -1;
+  --z-base:     0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+  --z-cursor:   9999;
+
+  /* ---- Layout ---- */
+  --max-width:       1200px;
+  --max-width-sm:    640px;
+  --max-width-md:    768px;
+  --max-width-lg:    1024px;
+  --nav-height:      64px;
+  --section-spacing: clamp(4rem, 8vw, 7rem);
+
+  /* ---- Glass ---- */
+  --glass-bg:     rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-blur:   20px;
+}
+
+
+/* ============================================
+   DARK MODE
+   ============================================ */
+[data-theme="dark"] {
+  --color-bg:                #09090B;
+  --color-surface:           #18181B;
+  --color-surface-secondary: #1F1F23;
+  --color-surface-hover:     #27272A;
+  --color-text-primary:      #FAFAFA;
+  --color-text-secondary:    #A1A1AA;
+  --color-text-tertiary:     #71717A;
+  --color-accent:            #6BA1FF;
+  --color-accent-hover:      #85B3FF;
+  --color-accent-subtle:     rgba(107, 161, 255, 0.1);
+  --color-accent-purple:     #A78BFA;
+  --color-accent-cyan:       #67E8F9;
+  --color-border:            rgba(255, 255, 255, 0.06);
+  --color-border-strong:     rgba(255, 255, 255, 0.12);
+  --color-selection-bg:      rgba(107, 161, 255, 0.2);
+  --color-code-bg:           #1F1F23;
+  --color-nav-bg:            rgba(9, 9, 11, 0.8);
+  --color-overlay:           rgba(0, 0, 0, 0.6);
+  --color-skeleton:          #27272A;
+
+  --shadow-xs:    0 1px 2px rgba(0,0,0,0.2);
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.25), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md:    0 4px 6px -1px rgba(0,0,0,0.35), 0 2px 4px -2px rgba(0,0,0,0.25);
+  --shadow-lg:    0 10px 25px -3px rgba(0,0,0,0.4), 0 4px 6px -4px rgba(0,0,0,0.3);
+  --shadow-xl:    0 20px 50px -5px rgba(0,0,0,0.5), 0 8px 10px -6px rgba(0,0,0,0.35);
+  --shadow-2xl:   0 25px 60px -12px rgba(0,0,0,0.6);
+  --shadow-inner: inset 0 2px 4px rgba(0,0,0,0.15);
+
+  --glass-bg:     rgba(24, 24, 27, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur:   24px;
+}
+
+
+/* ============================================
+   THEME TRANSITION
+   Applied briefly during toggle for smooth swap.
+   ============================================ */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition:
+    background-color var(--duration-slow) var(--ease-out),
+    color            var(--duration-moderate) var(--ease-out),
+    border-color     var(--duration-moderate) var(--ease-out),
+    box-shadow       var(--duration-moderate) var(--ease-out),
+    fill             var(--duration-moderate) var(--ease-out),
+    stroke           var(--duration-moderate) var(--ease-out) !important;
+}
