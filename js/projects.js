@@ -58,7 +58,7 @@ const PROJECTS = [
   {
     id: 'financify',
     title: 'Financify',
-    image: 'assets/images/projects/financify.PNG',
+    image: 'assets/images/projects/financify.png',
     label: 'Full-Stack Application',
     category: 'fullstack',
     description: 'A React + Vite + Supabase personal finance tracker allowing users to manage wallets, transactions, budgets, and savings goals with dynamic analytics.',
@@ -71,7 +71,7 @@ const PROJECTS = [
   {
     id: 'marathon',
     title: 'marathon',
-    image: 'assets/images/projects/marathon.PNG',
+    image: 'assets/images/projects/marathon.png',
     label: 'Frontend',
     category: 'frontend',
     description: 'A fully responsive event website for a marathon event. Built with HTML5, CSS3, and JavaScript.',
